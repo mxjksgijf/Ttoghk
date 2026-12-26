@@ -1,0 +1,361 @@
+{
+    "admin_guid": "U0HZiTa0fea1fad0451d56141e797be9",
+    "g0IrvNa03df622fcd4c8bdca7b833b92": {
+        "volume": 100,
+        "moaf": [],
+        "mute": [],
+        "kill": [],
+        "owners": [],
+        "special_users": [],
+        "warnings": {},
+        "filter": [],
+        "stats_start_time": "",
+        "daily_stats": {
+            "total_messages": 17,
+            "total_gifs": 0,
+            "total_videos": 0,
+            "total_photos": 0,
+            "user_activity": {
+                "u0HZiTa0fea1fad0451d56141e797be9": 13,
+                "u0KZYRn04133a14becd568cc99326802": 4
+            }
+        },
+        "warn_limit": 5,
+        "timer_delete": 5,
+        "filters_status": {
+            "word_filter": true,
+            "link_filter": true,
+            "warning_filter": true,
+            "forward_filter": true,
+            "kill_system": true,
+            "gif_filter": true,
+            "photo_filter": true,
+            "voice_filter": true,
+            "music_filter": true,
+            "video_filter": true,
+            "hashtag_filter": true,
+            "farewell": true,
+            "wellcome": true,
+            "learning": true,
+            "speak": true
+        },
+        "learning": {
+            "enabled": false,
+            "phrases": {}
+        },
+        "activity": {
+            "u0HZiTa0fea1fad0451d56141e797be9": 13,
+            "u0KZYRn04133a14becd568cc99326802": 4
+        }
+    },
+    "g0GKKzn0a9762d666bed193bc97526ae": {
+        "volume": 100,
+        "moaf": [],
+        "mute": [],
+        "kill": [],
+        "owners": [],
+        "special_users": [],
+        "warnings": {},
+        "filter": [],
+        "stats_start_time": "",
+        "daily_stats": {
+            "total_messages": 18,
+            "total_gifs": 1,
+            "total_videos": 0,
+            "total_photos": 0,
+            "user_activity": {
+                "u0KZYRn04133a14becd568cc99326802": 3,
+                "null": 1,
+                "u0D7HoI04a7eb2fcce495ae3976aa5df": 1,
+                "u0DRuG603bb3a6540c4892a5149eddc3": 2,
+                "u0IgNq80ccd9dd02326fc1a15af64beb": 3,
+                "u0DbvgW092b397110683b68f6936e6cb": 1,
+                "u0Ct5zd040bbe91287be996beba303f4": 2,
+                "u0Kdwfv09675e739938823d266a6b69b": 1,
+                "u0Kj77P08ad5cdcc74ea6ba4a6af5607": 1,
+                "u0K2p5a02090749c5ae86a85e9d26953": 1,
+                "null": 1
+            }
+        },
+        "warn_limit": 5,
+        "timer_delete": 5,
+        "filters_status": {
+            "word_filter": false,
+            "link_filter": false,
+            "warning_filter": false,
+            "forward_filter": false,
+            "kill_system": false,
+            "gif_filter": false,
+            "photo_filter": false,
+            "voice_filter": false,
+            "music_filter": false,
+            "video_filter": false,
+            "hashtag_filter": false,
+            "farewell": false,
+            "wellcome": false,
+            "learning": false,
+            "speak": false
+        },
+        "learning": {
+            "enabled": false,
+            "phrases": {}
+        },
+        "activity": {
+            "u0KZYRn04133a14becd568cc99326802": 3,
+            "null": 1,
+            "u0D7HoI04a7eb2fcce495ae3976aa5df": 1,
+            "u0DRuG603bb3a6540c4892a5149eddc3": 2,
+            "u0IgNq80ccd9dd02326fc1a15af64beb": 3,
+            "u0DbvgW092b397110683b68f6936e6cb": 1,
+            "u0Ct5zd040bbe91287be996beba303f4": 2,
+            "u0Kdwfv09675e739938823d266a6b69b": 1,
+            "u0Kj77P08ad5cdcc74ea6ba4a6af5607": 1,
+            "u0K2p5a02090749c5ae86a85e9d26953": 1,
+            "null": 1
+        }
+    },
+    "g0I7s8T0997654c53f1aad63a0487da6": {
+        "volume": 100,
+        "moaf": [],
+        "mute": [],
+        "kill": [],
+        "owners": [],
+        "special_users": [],
+        "warnings": {},
+        "filter": [],
+        "stats_start_time": "",
+        "daily_stats": {
+            "total_messages": 1,
+            "total_gifs": 0,
+            "total_videos": 0,
+            "total_photos": 0,
+            "user_activity": {
+                "u0GMpVd0ca069da95469c13eda295dee": 1
+            }
+        },
+        "warn_limit": 5,
+        "timer_delete": 5,
+        "filters_status": {
+            "word_filter": false,
+            "link_filter": false,
+            "warning_filter": false,
+            "forward_filter": false,
+            "kill_system": false,
+            "gif_filter": false,
+            "photo_filter": false,
+            "voice_filter": false,
+            "music_filter": false,
+            "video_filter": false,
+            "hashtag_filter": false,
+            "farewell": false,
+            "wellcome": false,
+            "learning": false,
+            "speak": false
+        },
+        "learning": {
+            "enabled": false,
+            "phrases": {}
+        },
+        "activity": {
+            "u0GMpVd0ca069da95469c13eda295dee": 1
+        }
+    },
+    "g0IE5nx073df43e214ed16fa2ac7bb0c": {
+        "volume": 100,
+        "moaf": [],
+        "mute": [],
+        "kill": [],
+        "owners": [],
+        "special_users": [],
+        "warnings": {},
+        "filter": [],
+        "stats_start_time": "",
+        "daily_stats": {
+            "total_messages": 1,
+            "total_gifs": 0,
+            "total_videos": 0,
+            "total_photos": 0,
+            "user_activity": {
+                "u0Crx1C05dc495a725f698e899ed6c0e": 1
+            }
+        },
+        "warn_limit": 5,
+        "timer_delete": 5,
+        "filters_status": {
+            "word_filter": false,
+            "link_filter": false,
+            "warning_filter": false,
+            "forward_filter": false,
+            "kill_system": false,
+            "gif_filter": false,
+            "photo_filter": false,
+            "voice_filter": false,
+            "music_filter": false,
+            "video_filter": false,
+            "hashtag_filter": false,
+            "farewell": false,
+            "wellcome": false,
+            "learning": false,
+            "speak": false
+        },
+        "learning": {
+            "enabled": false,
+            "phrases": {}
+        },
+        "activity": {
+            "u0Crx1C05dc495a725f698e899ed6c0e": 1
+        }
+    },
+    "g0I9Mp604e941d8cadd842f9baf6f541": {
+        "volume": 100,
+        "moaf": [],
+        "mute": [],
+        "kill": [],
+        "owners": [],
+        "special_users": [],
+        "warnings": {},
+        "filter": [],
+        "stats_start_time": "",
+        "daily_stats": {
+            "total_messages": 8,
+            "total_gifs": 0,
+            "total_videos": 0,
+            "total_photos": 0,
+            "user_activity": {
+                "u0GxEV70d7f7821aca12a43eece53d73": 3,
+                "u0KiGM2064332fd8d36431c1906be695": 1,
+                "u0KZYRn04133a14becd568cc99326802": 1,
+                "null": 1,
+                "u0KgxuF0f12a7498242a8e9043f2bf70": 1,
+                "u0DlmIW001ccec61a3b2fc12f13aeae9": 1
+            }
+        },
+        "warn_limit": 5,
+        "timer_delete": 5,
+        "filters_status": {
+            "word_filter": false,
+            "link_filter": false,
+            "warning_filter": false,
+            "forward_filter": false,
+            "kill_system": false,
+            "gif_filter": false,
+            "photo_filter": false,
+            "voice_filter": false,
+            "music_filter": false,
+            "video_filter": false,
+            "hashtag_filter": false,
+            "farewell": false,
+            "wellcome": false,
+            "learning": false,
+            "speak": false
+        },
+        "learning": {
+            "enabled": false,
+            "phrases": {}
+        },
+        "activity": {
+            "u0GxEV70d7f7821aca12a43eece53d73": 3,
+            "u0KiGM2064332fd8d36431c1906be695": 1,
+            "u0KZYRn04133a14becd568cc99326802": 1,
+            "null": 1,
+            "u0KgxuF0f12a7498242a8e9043f2bf70": 1,
+            "u0DlmIW001ccec61a3b2fc12f13aeae9": 1
+        }
+    },
+    "g0Ihilp044229487276047ccd0a89a51": {
+        "volume": 100,
+        "moaf": [],
+        "mute": [],
+        "kill": [],
+        "owners": [],
+        "special_users": [],
+        "warnings": {},
+        "filter": [],
+        "stats_start_time": "",
+        "daily_stats": {
+            "total_messages": 1,
+            "total_gifs": 0,
+            "total_videos": 0,
+            "total_photos": 0,
+            "user_activity": {
+                "u0J7OIl095304a05e7ba58153efd04eb": 1
+            }
+        },
+        "warn_limit": 5,
+        "timer_delete": 5,
+        "filters_status": {
+            "word_filter": false,
+            "link_filter": false,
+            "warning_filter": false,
+            "forward_filter": false,
+            "kill_system": false,
+            "gif_filter": false,
+            "photo_filter": false,
+            "voice_filter": false,
+            "music_filter": false,
+            "video_filter": false,
+            "hashtag_filter": false,
+            "farewell": false,
+            "wellcome": false,
+            "learning": false,
+            "speak": false
+        },
+        "learning": {
+            "enabled": false,
+            "phrases": {}
+        },
+        "activity": {
+            "u0J7OIl095304a05e7ba58153efd04eb": 1
+        }
+    },
+    "g0IZ4EV055d7c45c53fb6c1383ff62cb": {
+        "volume": 100,
+        "moaf": [],
+        "mute": [],
+        "kill": [],
+        "owners": [],
+        "special_users": [],
+        "warnings": {},
+        "filter": [],
+        "stats_start_time": "",
+        "daily_stats": {
+            "total_messages": 5,
+            "total_gifs": 0,
+            "total_videos": 0,
+            "total_photos": 0,
+            "user_activity": {
+                "u0CqABN06943abec6de7f05590f61ad0": 1,
+                "u0KZYRn04133a14becd568cc99326802": 2,
+                "null": 2
+            }
+        },
+        "warn_limit": 5,
+        "timer_delete": 5,
+        "filters_status": {
+            "word_filter": false,
+            "link_filter": false,
+            "warning_filter": false,
+            "forward_filter": false,
+            "kill_system": false,
+            "gif_filter": false,
+            "photo_filter": false,
+            "voice_filter": false,
+            "music_filter": false,
+            "video_filter": false,
+            "hashtag_filter": false,
+            "farewell": false,
+            "wellcome": false,
+            "learning": false,
+            "speak": false
+        },
+        "learning": {
+            "enabled": false,
+            "phrases": {}
+        },
+        "activity": {
+            "u0CqABN06943abec6de7f05590f61ad0": 1,
+            "u0KZYRn04133a14becd568cc99326802": 2,
+            "null": 2
+        }
+    }
+}
